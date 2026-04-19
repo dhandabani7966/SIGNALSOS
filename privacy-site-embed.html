@@ -1,0 +1,314 @@
+<style>
+  .sos-privacy {
+    --bg: #09111f;
+    --panel: rgba(13, 24, 44, 0.94);
+    --panel-border: rgba(255, 255, 255, 0.08);
+    --text: #f5f7fb;
+    --muted: #b4c0d6;
+    --accent: #2fd3a6;
+    --accent-2: #5ea1ff;
+    --danger: #ff6b6b;
+    --shadow: 0 24px 80px rgba(0, 0, 0, 0.28);
+    color: var(--text);
+    font-family: "Segoe UI", Arial, sans-serif;
+    line-height: 1.6;
+    background:
+      radial-gradient(circle at top left, rgba(94, 161, 255, 0.22), transparent 36%),
+      radial-gradient(circle at top right, rgba(47, 211, 166, 0.16), transparent 28%),
+      linear-gradient(180deg, #08101d 0%, #0b1426 100%);
+    border-radius: 28px;
+    padding: 28px 18px 36px;
+  }
+
+  .sos-privacy * {
+    box-sizing: border-box;
+  }
+
+  .sos-privacy .hero,
+  .sos-privacy .card {
+    background: var(--panel);
+    border: 1px solid var(--panel-border);
+    border-radius: 22px;
+    box-shadow: var(--shadow);
+  }
+
+  .sos-privacy .hero {
+    padding: 32px 24px;
+    margin-bottom: 18px;
+  }
+
+  .sos-privacy .eyebrow {
+    display: inline-block;
+    padding: 8px 12px;
+    border-radius: 999px;
+    background: rgba(94, 161, 255, 0.12);
+    color: #cfe6ff;
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 0.05em;
+    text-transform: uppercase;
+  }
+
+  .sos-privacy h1 {
+    margin: 14px 0 8px;
+    font-size: 38px;
+    line-height: 1.1;
+  }
+
+  .sos-privacy h2 {
+    margin: 0 0 12px;
+    font-size: 24px;
+  }
+
+  .sos-privacy p {
+    margin: 0 0 12px;
+    color: var(--muted);
+  }
+
+  .sos-privacy .meta {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin-top: 18px;
+  }
+
+  .sos-privacy .meta span {
+    padding: 10px 12px;
+    border-radius: 14px;
+    background: rgba(255, 255, 255, 0.06);
+    color: #e5ecfb;
+    font-size: 14px;
+  }
+
+  .sos-privacy .grid {
+    display: grid;
+    gap: 18px;
+  }
+
+  .sos-privacy .card {
+    padding: 24px 20px;
+  }
+
+  .sos-privacy .split {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 16px;
+  }
+
+  .sos-privacy .badge {
+    display: inline-block;
+    margin-bottom: 10px;
+    padding: 6px 10px;
+    border-radius: 999px;
+    font-size: 12px;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+  }
+
+  .sos-privacy .badge.green {
+    background: rgba(47, 211, 166, 0.14);
+    color: #9ff0dc;
+  }
+
+  .sos-privacy .badge.blue {
+    background: rgba(94, 161, 255, 0.14);
+    color: #cfe5ff;
+  }
+
+  .sos-privacy .badge.red {
+    background: rgba(255, 107, 107, 0.14);
+    color: #ffc7c7;
+  }
+
+  .sos-privacy ul {
+    list-style: none;
+    padding: 0;
+    margin: 14px 0 0;
+    display: grid;
+    gap: 10px;
+  }
+
+  .sos-privacy li {
+    background: rgba(255, 255, 255, 0.04);
+    border-radius: 14px;
+    padding: 12px 14px;
+    color: #edf2fb;
+  }
+
+  .sos-privacy a {
+    color: #9ed0ff;
+    text-decoration: none;
+  }
+
+  .sos-privacy a:hover {
+    text-decoration: underline;
+  }
+
+  .sos-privacy .foot {
+    margin-top: 18px;
+    text-align: center;
+    color: #92a4c1;
+    font-size: 13px;
+  }
+
+  @media (max-width: 780px) {
+    .sos-privacy .split {
+      grid-template-columns: 1fr;
+    }
+
+    .sos-privacy h1 {
+      font-size: 30px;
+    }
+  }
+</style>
+
+<div class="sos-privacy">
+  <section class="hero">
+    <div class="eyebrow">Privacy Policy</div>
+    <h1>SignalSOS</h1>
+    <p>
+      This Privacy Policy explains how SignalSOS collects, uses, stores, and protects
+      information when you use the app's accident detection and emergency alert features.
+    </p>
+    <div class="meta">
+      <span>Effective date: 30 March 2026</span>
+      <span>Developer: DecodeNow</span>
+      <span>Email: shaketech003@gmail.com</span>
+    </div>
+  </section>
+
+  <section class="grid">
+    <article class="card split">
+      <div>
+        <div class="badge green">Overview</div>
+        <h2>Emergency safety features</h2>
+        <ul>
+          <li>Monitoring starts only after the user taps <strong>Start Monitoring</strong>.</li>
+          <li>The app runs as a foreground service with a persistent notification while active.</li>
+          <li>If a possible incident is detected, the app shows a countdown with a cancel option.</li>
+          <li>After the countdown, the app sends the emergency SMS and opens a fullscreen emergency screen.</li>
+        </ul>
+      </div>
+      <div>
+        <div class="badge blue">User control</div>
+        <h2>How emergency actions work</h2>
+        <ul>
+          <li>The app does <strong>not</strong> place calls automatically.</li>
+          <li>The app places a direct phone call only after the user taps <strong>CALL</strong>.</li>
+          <li>The app can automatically send an emergency SMS to saved contacts after the countdown.</li>
+          <li>The app does not stream audio or connect to emergency services directly.</li>
+        </ul>
+      </div>
+    </article>
+
+    <article class="card">
+      <div class="badge blue">Information collected</div>
+      <h2>What SignalSOS may process</h2>
+      <ul>
+        <li><strong>Motion and sensor data:</strong> accelerometer readings are used to detect possible falls or crashes while monitoring is active.</li>
+        <li><strong>Location data:</strong> used only to generate an emergency map link and support trusted places when enabled by the user.</li>
+        <li><strong>Emergency contact phone numbers:</strong> entered and managed by the user inside the app.</li>
+        <li><strong>Emergency contact phone numbers:</strong> entered and managed by the user inside the app.</li>
+        <li><strong>Detection history:</strong> stored locally so users can review previous alerts and test events.</li>
+      </ul>
+    </article>
+
+    <article class="card split">
+      <div>
+        <div class="badge green">Use of information</div>
+        <h2>Why the app uses this information</h2>
+        <ul>
+          <li>To detect possible falls or crash events while monitoring is active.</li>
+          <li>To prepare and send an SOS message that can include a map link and emergency details.</li>
+          <li>To allow the user to quickly contact a saved primary contact from the emergency screen.</li>
+          <li>To maintain local settings, trusted places, and detection history on the device.</li>
+        </ul>
+      </div>
+      <div>
+        <div class="badge red">Data sharing</div>
+        <h2>What SignalSOS does not do</h2>
+        <ul>
+          <li>We do not sell user data.</li>
+          <li>We do not use personal data for advertising purposes.</li>
+          <li>We do not share personal data with advertising networks.</li>
+          <li>We do not automatically place phone calls without user action.</li>
+        </ul>
+      </div>
+    </article>
+
+    <article class="card">
+      <div class="badge blue">Permissions</div>
+      <h2>Why app permissions are requested</h2>
+      <ul>
+        <li><strong>SMS:</strong> to send the emergency alert to saved contacts after the countdown.</li>
+        <li><strong>Phone:</strong> to place a direct call when the user taps CALL on the emergency screen.</li>
+        <li><strong>Location:</strong> to add a map link and support trusted places.</li>
+        <li><strong>Notifications:</strong> to show the foreground service and emergency alerts.</li>
+        <li><strong>Vibration and audio settings:</strong> to play a loud emergency alert with vibration.</li>
+      </ul>
+    </article>
+
+    <article class="card split">
+      <div>
+        <div class="badge green">Storage and retention</div>
+        <h2>Where data is stored</h2>
+        <p>
+          Emergency contacts, trusted place settings, sensitivity settings,
+          and detection history are stored locally on the user's device.
+        </p>
+        <p>
+          This information remains on the device unless the user manually changes device-level backup,
+          export, or sharing behavior outside the app.
+        </p>
+      </div>
+      <div>
+        <div class="badge blue">Security and control</div>
+        <h2>How users stay in control</h2>
+        <ul>
+          <li>Users can start or stop monitoring at any time.</li>
+          <li>Users can cancel the countdown before emergency actions are shown.</li>
+          <li>Users can edit or remove contacts.</li>
+          <li>Users can clear detection history.</li>
+          <li>Users can choose whether to add optional app settings.</li>
+        </ul>
+      </div>
+    </article>
+
+    <article class="card split">
+      <div>
+        <div class="badge blue">Policy updates</div>
+        <h2>Changes to this Privacy Policy</h2>
+        <p>
+          This Privacy Policy may be updated from time to time to reflect app improvements,
+          legal requirements, or changes in how SignalSOS operates.
+        </p>
+        <p>
+          When material changes are made, the updated policy will be published with a revised effective date.
+        </p>
+      </div>
+      <div>
+        <div class="badge red">Children</div>
+        <h2>Children's privacy</h2>
+        <p>
+          SignalSOS is not designed for independent use by young children without parental or guardian supervision.
+        </p>
+        <p>
+          Users should only add personal information when they understand how the emergency workflow operates.
+        </p>
+      </div>
+    </article>
+
+    <article class="card">
+      <div class="badge red">Contact</div>
+      <h2>Contact information</h2>
+      <p>
+        If you have questions about this Privacy Policy or the app's data handling practices,
+        contact <a href="mailto:shaketech003@gmail.com">shaketech003@gmail.com</a>.
+      </p>
+      <p>
+        Website: <a href="https://sites.google.com/view/decodenow-privacy-policy/home">https://sites.google.com/view/decodenow-privacy-policy/home</a>
+      </p>
+    </article>
+  </section>
+</div>
